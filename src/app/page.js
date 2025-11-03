@@ -22,7 +22,7 @@ export default function Home() {
           <Image src={Navy} alt="Navy" width={450} height={450} className="img-fixed" />
         </div>
 
-        <Thumbnails images={images} />
+        <Thumbnails />
         <ColorDots />
       </div>
     </>

@@ -78,6 +78,7 @@ li {
 
 h1,
 h2 {
+  font-size: 68px;
   margin: 0;
 }
 
@@ -109,11 +110,7 @@ h2 {
   grid-row: 1;
   align-items: center;
   justify-content: center;
-}
-
-.img-fixed {
-  width: 450px;
-  height: auto;
+  margin-top: 70px;
 }
 
 /* THUMBNAILS */
@@ -123,9 +120,7 @@ h2 {
   align-items: center;
   justify-content: center;
   gap: 20px;
-  overflow: visible; /* vigtig: gør overflow synligt */
-  margin-top: -40px; /* træk thumbs udenfor deres grid-celle (juster efter behov) */
-  z-index: 5; /* sørg for at de ligger ovenpå andre elementer */
+  margin-top: 70px;
 }
 
 .thumbs img {
@@ -169,8 +164,8 @@ h2 {
 }
 
 .dot {
-  width: 16px;
-  height: 16px;
+  width: 18px;
+  height: 18px;
   border-radius: 50%;
   display: block;
 }
